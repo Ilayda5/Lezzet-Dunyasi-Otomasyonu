@@ -1,0 +1,37 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "uThemes.FlaticonPicker - FlatIcons",
+  "Description": "",
+  "Category": "Editor Tools",
+  "AlternateCategory": "Developer Tools",
+  "IssueTrackerUrl": "https://github.com/harikrishna43/uThemes.FlaticonPicker/issues",
+  "PackageType": "Package",
+  "LicenseTypes": [
+    "Free"
+  ],
+  "Tags": [
+    "PropertyEditors",
+    "uThemes",
+    "Umbraco 17",
+    ".NET 10",
+    "umbraco-marketplace"
+  ],
+  "AuthorDetails": {
+    "Name": "Harikrushna Parmar",
+    "Description": "Harikrushna Parmar is an Umbraco Master who loves explore challenges and working with agencies on Umbraco CMS.",
+    "Url": "https://www.harikrishnaparmar.co.in",
+    "ImageUrl": "https://www.harikrishnaparmar.co.in/media/4a0hszkl/hk.jpg",
+    "Contributors": []
+  },
+  "Screenshots": [
+    {
+      "VideoUrl": "https://youtu.be/ngJpQPudqHk",
+      "Caption": "How to configure uTheme Flaticon Picker, and render it in frontend."
+    }
+  ],
+  "VideoUrl": "https://youtu.be/ngJpQPudqHk",
+  "RelatedPackages": [],
+  "LookingForContributors": true,
+  "LookingForMaintainer": false
+
+}

@@ -1,0 +1,232 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/flaticon.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\flaticon.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-MNapmnfFT/heVeX8rh3tQEb14u98klzWiL8vVcF0R5o="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4094"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022MNapmnfFT/heVeX8rh3tQEb14u98klzWiL8vVcF0R5o=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/flaticon.kfwgql0oqh.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\flaticon.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kfwgql0oqh"},{"Name":"integrity","Value":"sha256-MNapmnfFT/heVeX8rh3tQEb14u98klzWiL8vVcF0R5o="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/assets/flaticon.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4094"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022MNapmnfFT/heVeX8rh3tQEb14u98klzWiL8vVcF0R5o=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/font-awesome-all.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\font-awesome-all.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-DN07GIEfebEttM4Jw0sLo0iEBo0JOSpZYI8p80n1qj8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"139694"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022DN07GIEfebEttM4Jw0sLo0iEBo0JOSpZYI8p80n1qj8=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/font-awesome-all.o5ojotftv9.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\font-awesome-all.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"o5ojotftv9"},{"Name":"integrity","Value":"sha256-DN07GIEfebEttM4Jw0sLo0iEBo0JOSpZYI8p80n1qj8="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/assets/font-awesome-all.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"139694"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022DN07GIEfebEttM4Jw0sLo0iEBo0JOSpZYI8p80n1qj8=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-brands-400.9i38cu5pj9.woff2">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-brands-400.woff2'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9i38cu5pj9"},{"Name":"integrity","Value":"sha256-P\u002BiQ0Ijs8MybwbkGkgHlKXLbrWI3hlUkCQ4VmC0N5xg="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-brands-400.woff2"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"107460"},{"Name":"Content-Type","Value":"font/woff2"},{"Name":"ETag","Value":"\u0022P\u002BiQ0Ijs8MybwbkGkgHlKXLbrWI3hlUkCQ4VmC0N5xg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-brands-400.woff2">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-brands-400.woff2'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-P\u002BiQ0Ijs8MybwbkGkgHlKXLbrWI3hlUkCQ4VmC0N5xg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"107460"},{"Name":"Content-Type","Value":"font/woff2"},{"Name":"ETag","Value":"\u0022P\u002BiQ0Ijs8MybwbkGkgHlKXLbrWI3hlUkCQ4VmC0N5xg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-solid-900.woff2">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-solid-900.woff2'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-0nvHUhBcB5\u002BKUW6RQkBqn8Esu0Cfm/hoHy3f4DYLUqY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"150472"},{"Name":"Content-Type","Value":"font/woff2"},{"Name":"ETag","Value":"\u00220nvHUhBcB5\u002BKUW6RQkBqn8Esu0Cfm/hoHy3f4DYLUqY=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-solid-900.yr4go0bt7r.woff2">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-solid-900.woff2'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yr4go0bt7r"},{"Name":"integrity","Value":"sha256-0nvHUhBcB5\u002BKUW6RQkBqn8Esu0Cfm/hoHy3f4DYLUqY="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-solid-900.woff2"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"150472"},{"Name":"Content-Type","Value":"font/woff2"},{"Name":"ETag","Value":"\u00220nvHUhBcB5\u002BKUW6RQkBqn8Esu0Cfm/hoHy3f4DYLUqY=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/fonts/flaticon.2evaedguxi.ttf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\flaticon.ttf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2evaedguxi"},{"Name":"integrity","Value":"sha256-al8\u002BgImE7X4XcL/0nCFytD3pHxOlOJYJQAof8BT9bio="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/assets/fonts/flaticon.ttf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"31640"},{"Name":"Content-Type","Value":"application/x-font-ttf"},{"Name":"ETag","Value":"\u0022al8\u002BgImE7X4XcL/0nCFytD3pHxOlOJYJQAof8BT9bio=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/fonts/flaticon.ttf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\flaticon.ttf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-al8\u002BgImE7X4XcL/0nCFytD3pHxOlOJYJQAof8BT9bio="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"31640"},{"Name":"Content-Type","Value":"application/x-font-ttf"},{"Name":"ETag","Value":"\u0022al8\u002BgImE7X4XcL/0nCFytD3pHxOlOJYJQAof8BT9bio=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/icons.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\icons.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-qMZ5d7kxW1GXLSBt4U\u002BqD5oVqejj4ISnLU\u002BbPye5zVo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4526"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022qMZ5d7kxW1GXLSBt4U\u002BqD5oVqejj4ISnLU\u002BbPye5zVo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/assets/icons.khu4qfd44i.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\icons.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"khu4qfd44i"},{"Name":"integrity","Value":"sha256-qMZ5d7kxW1GXLSBt4U\u002BqD5oVqejj4ISnLU\u002BbPye5zVo="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/assets/icons.json"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4526"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022qMZ5d7kxW1GXLSBt4U\u002BqD5oVqejj4ISnLU\u002BbPye5zVo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.5ybeebg9dz.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5ybeebg9dz"},{"Name":"integrity","Value":"sha256-A7JvSBzN4X/o47nMEDH6Zca13AjMCbrMhyb1P84Mp1E="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"254"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022A7JvSBzN4X/o47nMEDH6Zca13AjMCbrMhyb1P84Mp1E=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-A7JvSBzN4X/o47nMEDH6Zca13AjMCbrMhyb1P84Mp1E="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"254"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022A7JvSBzN4X/o47nMEDH6Zca13AjMCbrMhyb1P84Mp1E=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.js.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-JSVH1pWmov\u002B58HRCuwfsJnOSA60l\u002BAKrNnEeuABPtyQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"793"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022JSVH1pWmov\u002B58HRCuwfsJnOSA60l\u002BAKrNnEeuABPtyQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.js.rg06z8zxpg.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rg06z8zxpg"},{"Name":"integrity","Value":"sha256-JSVH1pWmov\u002B58HRCuwfsJnOSA60l\u002BAKrNnEeuABPtyQ="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.js.map"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"793"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022JSVH1pWmov\u002B58HRCuwfsJnOSA60l\u002BAKrNnEeuABPtyQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.ctoix0fwqr.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ctoix0fwqr"},{"Name":"integrity","Value":"sha256-IP\u002B6vzLi78cd1A\u002BfnF\u002Bn2tuv0LIZZDwA8E680G6o7Og="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"25865"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022IP\u002B6vzLi78cd1A\u002BfnF\u002Bn2tuv0LIZZDwA8E680G6o7Og=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-IP\u002B6vzLi78cd1A\u002BfnF\u002Bn2tuv0LIZZDwA8E680G6o7Og="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"25865"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022IP\u002B6vzLi78cd1A\u002BfnF\u002Bn2tuv0LIZZDwA8E680G6o7Og=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.js.kfx15a92r3.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kfx15a92r3"},{"Name":"integrity","Value":"sha256-gPzW5cMRv\u002Bp1TE2tJAVfRv40m1/gxCIQDbfLCxxJbqQ="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.js.map"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"47061"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022gPzW5cMRv\u002Bp1TE2tJAVfRv40m1/gxCIQDbfLCxxJbqQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.js.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-gPzW5cMRv\u002Bp1TE2tJAVfRv40m1/gxCIQDbfLCxxJbqQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"47061"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022gPzW5cMRv\u002Bp1TE2tJAVfRv40m1/gxCIQDbfLCxxJbqQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.8drlgd6ai7.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"8drlgd6ai7"},{"Name":"integrity","Value":"sha256-zMH6M6iis94fwcVKNhlpuC6i4jJ24FVN86H81tGS0\u002BE="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"9078"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022zMH6M6iis94fwcVKNhlpuC6i4jJ24FVN86H81tGS0\u002BE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zMH6M6iis94fwcVKNhlpuC6i4jJ24FVN86H81tGS0\u002BE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"9078"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022zMH6M6iis94fwcVKNhlpuC6i4jJ24FVN86H81tGS0\u002BE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.js.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-OOdr\u002B9ua2UIEU1W4uXIKJFy8rzBAvMBWzt8ZRrHQZmQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"8491"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022OOdr\u002B9ua2UIEU1W4uXIKJFy8rzBAvMBWzt8ZRrHQZmQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.js.o0upr6ndq2.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"o0upr6ndq2"},{"Name":"integrity","Value":"sha256-OOdr\u002B9ua2UIEU1W4uXIKJFy8rzBAvMBWzt8ZRrHQZmQ="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.js.map"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8491"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022OOdr\u002B9ua2UIEU1W4uXIKJFy8rzBAvMBWzt8ZRrHQZmQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zUyWAPkn4sDC7sCGRRzvMLxWiXrEQybKrYZbeAIDalM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2858"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022zUyWAPkn4sDC7sCGRRzvMLxWiXrEQybKrYZbeAIDalM=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.js.4s88aeclgu.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4s88aeclgu"},{"Name":"integrity","Value":"sha256-jN\u002BMei/OlaCaaw0APw00PtF4e/tdiVDbHJjj8JGZEYU="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.js.map"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5340"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022jN\u002BMei/OlaCaaw0APw00PtF4e/tdiVDbHJjj8JGZEYU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.js.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-jN\u002BMei/OlaCaaw0APw00PtF4e/tdiVDbHJjj8JGZEYU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5340"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022jN\u002BMei/OlaCaaw0APw00PtF4e/tdiVDbHJjj8JGZEYU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.nrlob9cfgp.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nrlob9cfgp"},{"Name":"integrity","Value":"sha256-zUyWAPkn4sDC7sCGRRzvMLxWiXrEQybKrYZbeAIDalM="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2858"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022zUyWAPkn4sDC7sCGRRzvMLxWiXrEQybKrYZbeAIDalM=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Oe\u002BuytELHx7Td7VhfRG13K\u002Bn0CxYBPLT15AiBdBEe9M="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"457"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022Oe\u002BuytELHx7Td7VhfRG13K\u002Bn0CxYBPLT15AiBdBEe9M=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.js.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-mh0BgF5WLI\u002Bfh48jeBgnAQDBo8jAbH5ZTZpHKMjdy/M="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1253"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022mh0BgF5WLI\u002Bfh48jeBgnAQDBo8jAbH5ZTZpHKMjdy/M=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.js.u2oi4xjb92.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"u2oi4xjb92"},{"Name":"integrity","Value":"sha256-mh0BgF5WLI\u002Bfh48jeBgnAQDBo8jAbH5ZTZpHKMjdy/M="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.js.map"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1253"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022mh0BgF5WLI\u002Bfh48jeBgnAQDBo8jAbH5ZTZpHKMjdy/M=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.vmpkisd50w.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"vmpkisd50w"},{"Name":"integrity","Value":"sha256-Oe\u002BuytELHx7Td7VhfRG13K\u002Bn0CxYBPLT15AiBdBEe9M="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"457"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022Oe\u002BuytELHx7Td7VhfRG13K\u002Bn0CxYBPLT15AiBdBEe9M=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/umbraco-package.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\umbraco-package.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Ubuq80GB0E\u002BD53gkp1VDcaFQumQroZESzZsudOv1AYI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"365"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022Ubuq80GB0E\u002BD53gkp1VDcaFQumQroZESzZsudOv1AYI=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/umbraco-package.voruhjsnko.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\umbraco-package.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"voruhjsnko"},{"Name":"integrity","Value":"sha256-Ubuq80GB0E\u002BD53gkp1VDcaFQumQroZESzZsudOv1AYI="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/umbraco-package.json"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"365"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022Ubuq80GB0E\u002BD53gkp1VDcaFQumQroZESzZsudOv1AYI=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.al9lei92pt.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"al9lei92pt"},{"Name":"integrity","Value":"sha256-MnaZAGUMLSmtzkWowy\u002B40fENF8qOd/aCS\u002B8IStaH6xQ="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1267"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022MnaZAGUMLSmtzkWowy\u002B40fENF8qOd/aCS\u002B8IStaH6xQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-MnaZAGUMLSmtzkWowy\u002B40fENF8qOd/aCS\u002B8IStaH6xQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1267"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022MnaZAGUMLSmtzkWowy\u002B40fENF8qOd/aCS\u002B8IStaH6xQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-e3seU1c5bMpLYt76yKJ6wUCw7963LVqWIp339R5nJDk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3074"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022e3seU1c5bMpLYt76yKJ6wUCw7963LVqWIp339R5nJDk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js.rguphh0uoo.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rguphh0uoo"},{"Name":"integrity","Value":"sha256-e3seU1c5bMpLYt76yKJ6wUCw7963LVqWIp339R5nJDk="},{"Name":"label","Value":"App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js.map"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3074"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022e3seU1c5bMpLYt76yKJ6wUCw7963LVqWIp339R5nJDk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 17:12:30 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

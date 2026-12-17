@@ -1,0 +1,14 @@
+{
+  "id": "uThemes.FlaticonPicker",
+  "name": "uThemes.FlaticonPicker",
+  "version": "1.0.0",
+  "allowTelemetry": true,
+  "extensions": [
+    {
+      "name": "uThemes Flaticon Picker Client Bundle",
+      "alias": "uThemes.FlaticonPicker.Client.Bundle",
+      "type": "bundle",
+      "js": "/App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js"
+    }
+  ]
+}

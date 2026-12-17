@@ -1,0 +1,384 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\flaticon.css'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/assets/flaticon.css</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>kfwgql0oqh</Fingerprint>
+      <Integrity>MNapmnfFT/heVeX8rh3tQEb14u98klzWiL8vVcF0R5o=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>4094</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\flaticon.css'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\font-awesome-all.css'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/assets/font-awesome-all.css</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>o5ojotftv9</Fingerprint>
+      <Integrity>DN07GIEfebEttM4Jw0sLo0iEBo0JOSpZYI8p80n1qj8=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>139694</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\font-awesome-all.css'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-brands-400.woff2'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-brands-400.woff2</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>9i38cu5pj9</Fingerprint>
+      <Integrity>P+iQ0Ijs8MybwbkGkgHlKXLbrWI3hlUkCQ4VmC0N5xg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>107460</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-brands-400.woff2'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-solid-900.woff2'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/assets/fonts/fa-solid-900.woff2</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>yr4go0bt7r</Fingerprint>
+      <Integrity>0nvHUhBcB5+KUW6RQkBqn8Esu0Cfm/hoHy3f4DYLUqY=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>150472</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\fa-solid-900.woff2'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\flaticon.ttf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/assets/fonts/flaticon.ttf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>2evaedguxi</Fingerprint>
+      <Integrity>al8+gImE7X4XcL/0nCFytD3pHxOlOJYJQAof8BT9bio=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>31640</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\fonts\flaticon.ttf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\icons.json'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/assets/icons.json</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>khu4qfd44i</Fingerprint>
+      <Integrity>qMZ5d7kxW1GXLSBt4U+qD5oVqejj4ISnLU+bPye5zVo=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>4526</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\assets\icons.json'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.js</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>5ybeebg9dz</Fingerprint>
+      <Integrity>A7JvSBzN4X/o47nMEDH6Zca13AjMCbrMhyb1P84Mp1E=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>254</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js.map'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/entrypoint-Cf2HPtnL.js.map</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>rg06z8zxpg</Fingerprint>
+      <Integrity>JSVH1pWmov+58HRCuwfsJnOSA60l+AKrNnEeuABPtyQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>793</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\entrypoint-Cf2HPtnL.js.map'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.js</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>ctoix0fwqr</Fingerprint>
+      <Integrity>IP+6vzLi78cd1A+fnF+n2tuv0LIZZDwA8E680G6o7Og=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>25865</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js.map'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/flaticon-DoABHAFr.js.map</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>kfx15a92r3</Fingerprint>
+      <Integrity>gPzW5cMRv+p1TE2tJAVfRv40m1/gxCIQDbfLCxxJbqQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>47061</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-DoABHAFr.js.map'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.js</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>8drlgd6ai7</Fingerprint>
+      <Integrity>zMH6M6iis94fwcVKNhlpuC6i4jJ24FVN86H81tGS0+E=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>9078</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js.map'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/flaticon-picker-modal.element-BS6fFPfV.js.map</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>o0upr6ndq2</Fingerprint>
+      <Integrity>OOdr+9ua2UIEU1W4uXIKJFy8rzBAvMBWzt8ZRrHQZmQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>8491</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker-modal.element-BS6fFPfV.js.map'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.js</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>nrlob9cfgp</Fingerprint>
+      <Integrity>zUyWAPkn4sDC7sCGRRzvMLxWiXrEQybKrYZbeAIDalM=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>2858</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js.map'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/flaticon-picker.element-Ciz_OXqI.js.map</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>4s88aeclgu</Fingerprint>
+      <Integrity>jN+Mei/OlaCaaw0APw00PtF4e/tdiVDbHJjj8JGZEYU=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>5340</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\flaticon-picker.element-Ciz_OXqI.js.map'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.js</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>vmpkisd50w</Fingerprint>
+      <Integrity>Oe+uytELHx7Td7VhfRG13K+n0CxYBPLT15AiBdBEe9M=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>457</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js.map'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/inject-fonts-CIsV8QgH.js.map</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>u2oi4xjb92</Fingerprint>
+      <Integrity>mh0BgF5WLI+fh48jeBgnAQDBo8jAbH5ZTZpHKMjdy/M=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>1253</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\inject-fonts-CIsV8QgH.js.map'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\umbraco-package.json'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/umbraco-package.json</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>voruhjsnko</Fingerprint>
+      <Integrity>Ubuq80GB0E+D53gkp1VDcaFQumQroZESzZsudOv1AYI=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>365</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\umbraco-package.json'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>al9lei92pt</Fingerprint>
+      <Integrity>MnaZAGUMLSmtzkWowy+40fENF8qOd/aCS+8IStaH6xQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>1267</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js.map'))">
+      <SourceType>Package</SourceType>
+      <SourceId>uThemes.FlaticonPicker</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>App_Plugins/uThemesFlaticonPicker/uthemes-flaticon-picker.js.map</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>rguphh0uoo</Fingerprint>
+      <Integrity>e3seU1c5bMpLYt76yKJ6wUCw7963LVqWIp339R5nJDk=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <FileLength>3074</FileLength>
+      <LastWriteTime>Mon, 22 Dec 2025 17:12:30 GMT</LastWriteTime>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\App_Plugins\uThemesFlaticonPicker\uthemes-flaticon-picker.js.map'))</OriginalItemSpec>
+    </StaticWebAsset>
+  </ItemGroup>
+</Project>
